@@ -1,0 +1,140 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Taclink.ATE.ITLA.SpecReader</name>
+    </assembly>
+    <members>
+        <member name="T:Taclink.ATE.ITLA.SpecReader.DataSource">
+            <summary>
+            数据源
+            </summary>
+        </member>
+        <member name="P:Taclink.ATE.ITLA.SpecReader.DataSource.Location">
+            <summary>
+            地区
+            </summary>
+        </member>
+        <member name="P:Taclink.ATE.ITLA.SpecReader.DataSource.Server">
+            <summary>
+            服务地址
+            </summary>
+        </member>
+        <member name="T:Taclink.ATE.ITLA.SpecReader.DataSourceHelper">
+            <summary>
+            数据源帮助类
+            </summary>
+        </member>
+        <member name="F:Taclink.ATE.ITLA.SpecReader.DataSourceHelper.DataSourceFileName">
+            <summary>
+            文件名
+            </summary>
+        </member>
+        <member name="F:Taclink.ATE.ITLA.SpecReader.DataSourceHelper.DataBaseName">
+            <summary>
+            基础数据库名
+            </summary>
+        </member>
+        <member name="F:Taclink.ATE.ITLA.SpecReader.DataSourceHelper.ConnectionTemplateString">
+            <summary>
+            连接字符串模板
+            </summary>
+        </member>
+        <member name="F:Taclink.ATE.ITLA.SpecReader.DataSourceHelper.DataSources">
+            <summary>
+            数据源设置
+            </summary>
+        </member>
+        <member name="M:Taclink.ATE.ITLA.SpecReader.DataSourceHelper.BuildDatabaseConnectionString(Taclink.ATE.ITLA.SpecReader.Location,Genray.Lib.Database.Enum.SpecMode)">
+            <summary>
+            创建数据库连接字符串
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Taclink.ATE.ITLA.SpecReader.DataSourceHelper.GetDatabaseName(Genray.Lib.Database.Enum.SpecMode)">
+            <summary>
+            获取数据库名
+            </summary>
+            <param name="mode"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Taclink.ATE.ITLA.SpecReader.DefaultSpecSelector">
+            <summary>
+            spec选择器实现
+            </summary>
+        </member>
+        <member name="M:Taclink.ATE.ITLA.SpecReader.DefaultSpecSelector.GetSpecValue``1(System.String)">
+            <inheritdoc />
+        </member>
+        <member name="M:Taclink.ATE.ITLA.SpecReader.DefaultSpecSelector.GetSpecValue``1(System.String,System.String)">
+            <inheritdoc />
+        </member>
+        <member name="M:Taclink.ATE.ITLA.SpecReader.DefaultSpecSelector.SetPosition(System.String,System.String,System.Int32)">
+            <inheritdoc />
+        </member>
+        <member name="T:Taclink.ATE.ITLA.SpecReader.ISpecSelector">
+            <summary>
+            spec选择器
+            </summary>
+        </member>
+        <member name="M:Taclink.ATE.ITLA.SpecReader.ISpecSelector.GetSpecValue``1(System.String)">
+            <summary>
+            获取Spec值
+            </summary>
+            <typeparam name="T">值类型或者字符串类型以及对应的数组类型</typeparam>
+            <param name="specKey"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Taclink.ATE.ITLA.SpecReader.ISpecSelector.GetSpecValue``1(System.String,System.String)">
+            <summary>
+            获取Spec值
+            </summary>
+            <typeparam name="T">值类型或者字符串类型以及对应的数组类型</typeparam>
+            <param name="specKey">SpecKey</param>
+            <param name="specGroup">Spec分组</param>
+            <returns></returns>
+        </member>
+        <member name="M:Taclink.ATE.ITLA.SpecReader.ISpecSelector.SetPosition(System.String,System.String,System.Int32)">
+            <summary>
+            定位Function规格
+            </summary>
+            <param name="condition">测试条件,默认为第一个测试条件</param>
+            <param name="threadId">线程,默认为第一个线程</param>
+            <param name="functionOrder">Function Order,默认为第一个Function</param>
+        </member>
+        <member name="P:Taclink.ATE.ITLA.SpecReader.LibVersion.ATEVersion">
+            <inheritdoc />
+        </member>
+        <member name="T:Taclink.ATE.ITLA.SpecReader.Location">
+            <summary>
+            地区
+            </summary>
+        </member>
+        <member name="F:Taclink.ATE.ITLA.SpecReader.Location.Wuxi">
+            <summary>
+            无锡
+            </summary>
+        </member>
+        <member name="F:Taclink.ATE.ITLA.SpecReader.Location.Chengdu">
+            <summary>
+            成都
+            </summary>
+        </member>
+        <member name="T:Taclink.ATE.ITLA.SpecReader.AteSpecFactory">
+            <summary>
+            工厂类提供spec类
+            </summary>
+        </member>
+        <member name="M:Taclink.ATE.ITLA.SpecReader.AteSpecFactory.CreateSpecSelector(Taclink.ATE.ITLA.SpecReader.Location,Genray.Lib.Database.Enum.SpecMode,System.String,System.String,System.Boolean)">
+            <summary>
+            创建指定工位的Spec选择器
+            </summary>
+            <param name="location">地区</param>
+            <param name="specMode">生产模式</param>
+            <param name="partNumber">产品型号</param>
+            <param name="workStation">工序名</param>
+            <param name="isOqcSpec">是否是OQC测试工序</param>
+            <returns>规格选择器</returns>
+            <exception cref="T:Genray.Lib.Common.Exception.ATELibraryException"></exception>
+        </member>
+    </members>
+</doc>

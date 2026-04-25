@@ -1,0 +1,3 @@
+1、确保外部设备已正确连接电脑
+2、点击“\RDI-V8.5.8.1\src\lib\Genray.Lib.Instrument.Config.exe”
+3

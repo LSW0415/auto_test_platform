@@ -1,0 +1,1875 @@
+﻿*******************************************************************************
+*                      RDI (Remote Debug Interface)                           *
+*******************************************************************************
+ 
+警告:
+===============================================================================
+ 1. 以下为用户脚本目录, 该目录在升级前后不会自动清理:
+     -> /src/project/UDF/
+ 2. 若更新失败, 请尝试采用有线网络连接;
+    若始终失败, 请手动下载最新的版本, 并自行升级。
+===============================================================================
+ 
+HISTORY:
+Release Version : V8.5.8.1
+Release Time    : 2025/12/24
+Released By     : Panda.Xiong  (Gralt.liao)
+Release Notes   :
+ ****************  What's New  ****************
+ v0.15
+ *) 完善脚本检索逻辑
+ *) 实现EGMP -- UID -- PN -- SN 关联
+ *) 实现ATE与EGMP解耦
+ *) 实现脚本执行按钮限制（后续优化完成暂停\停止按钮功能）
+ ****************  Enhancement  ***************
+ *) 结合EGMP实现脚本功能 （Geralt.Liao）
+ ****************  Bug Fixing  ****************
+ *) 完善报错显示文本描述，针对不同错误返回不同的报错信息
+ ****************  Others  ********************
+ *) 后续如果出现连接服务器的ip与拉取服务器数据不一致的问题时，
+ *) 解决方法参考：http://172.18.0.56:11000/issues/2057?issue_count=51&issue_position=17&next_issue_id=498&prev_issue_id=496
+===============================================================================
+
+ Release Notes   :
+ ****************  What's New  ****************
+ v0.14
+ *) 修改测试记录上传功能逻辑，分为手动上传和自动上传（逻辑待完善）
+ ****************  Enhancement  ***************
+ *) 结合EGMP实现脚本功能 （Geralt.Liao）
+ ****************  Bug Fixing  ****************
+ *) 网络连接报错文本等更改为更详细
+ ****************  Others  ********************
+ *) 后续如果出现连接服务器的ip与拉取服务器数据不一致的问题时，
+ *) 解决方法参考：http://172.18.0.56:11000/issues/2057?issue_count=51&issue_position=17&next_issue_id=498&prev_issue_id=496
+===============================================================================
+v0.13
+ *) 平台页面脚本执行界面的按钮控制功能已完善，实现按钮组互斥
+ ****************  Enhancement  ***************
+ *) 结合EGMP实现脚本功能 （Geralt.Liao）
+ ****************  Bug Fixing  ****************
+ 
+ ****************  Others  ********************
+ *) 测试记录上传功能逻辑待完善
+===============================================================================
+
+Release Notes   :
+ ****************  What's New  ****************
+v0.12
+ *) 实现远程脚本下载
+ *) 实现远程脚本上传
+ *) 实现远程脚本配置文件压缩包上传
+ *) 实现远程脚本配置文件压缩包下载
+ *) 实现远程memmap下载
+ *) 实现远程memmap上传
+ *) 实现清理非设定文件
+ ****************  Enhancement  ***************
+ *) 结合EGMP实现脚本功能 （Geralt.Liao）
+ ****************  Bug Fixing  ****************
+ 
+ ****************  Others  ********************
+  *) 测试记录上传功能逻辑待完善
+ *) 平台页面脚本执行界面的按钮控制功能待完善
+===============================================================================
+Release Version : V8.5.8.1
+Release Time    : 2025/10/30
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+v0.9
+ *) 修改100G EML加电板脚本
+ *) 增加脚本上传/下载
+ *) 增加脚本配置文件上传/下载（上传存在BUG）
+ ****************  Enhancement  ***************
+ *) 结合EGMP实现脚本功能 （Geralt.Liao）
+ ****************  Bug Fixing  ****************
+ *) 目前自动化测试平台脚本部分功能待完善
+ 
+ ****************  Others  ********************
+ N/A
+===============================================================================
+Release Version : V8.5.8.1
+Release Time    : 2025/10/20
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+使用tkinter
+ 
+ ****************  Enhancement  ***************
+ *) 结合EGMP实现脚本功能 （Geralt.Liao）
+ ****************  Bug Fixing  ****************
+ *) 目前自动化测试平台脚本部分功能待完善
+ 
+ ****************  Others  ********************
+ N/A
+===============================================================================
+Release Version : V8.5.8.1
+Release Time    : 2025/09/29
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+使用tkinter
+ 
+ ****************  Enhancement  ***************
+ *) 移植16lamda光功率计脚本 （Geralt.Liao）
+ *) 移植16通道脚本 （Geralt.Liao）
+ *) 实现50G PON OLT加电板脚本 （Geralt.Liao）
+ *) 移植50G PON 光功率计脚本 （Geralt.Liao）
+ *) 实现ITLA项目模块校准脚本 （Geralt.Liao）
+ ****************  Bug Fixing  ****************
+ *) 目前自动化测试平台脚本部分功能待完善
+ *) 需要对接完成后端
+ 
+ ****************  Others  ********************
+ N/A
+===============================================================================
+Release Version : V8.5.8.1
+Release Time    : 2025/07/24
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+使用tkinter
+ 
+ ****************  Enhancement  ***************
+ *) 实现脚本执行逻辑 （Geralt.Liao）
+ *) 优化“主页”显示 （Geralt.Liao）
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+===============================================================================
+Release Version : V8.5.8.1
+Release Time    : 2025/07/22
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+使用tkinter
+ 
+ ****************  Enhancement  ***************
+ *) 实现测试平台执行目标脚本 （Geralt.Liao）
+ *) 实现print输出重定向到“测试日志”文本区域 （Geralt.Liao）
+ *) 实现print文本实现刷新 （Geralt.Liao）
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+===============================================================================
+Release Version : V8.5.8.1
+Release Time    : 2025/07/17
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+使用tkinter
+ 
+ ****************  Enhancement  ***************
+ *) 增加UI界面框架 （Geralt.Liao）
+ *) 实现UI--“主页”设备刷新功能逻辑（Geralt.Liao）
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+===============================================================================
+Release Version : V8.5.8.1
+Release Time    : 2025/06/6
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) 增加适配 50G PON 三模OLT 加电板脚本 （Geralt.Liao）
+ *) 增加适配 50G PON 三模OLT OPM脚本 （Geralt.Liao）
+ *) 增加适配 AOC温箱脚本 （Geralt.Liao）
+ *) 增加适配 400G LOW POWER脚本 （Geralt.Liao）
+ *) 增加适配 H项目脚本 （Geralt.Liao）
+ *) 修改脚本逻辑，可本地读取MEMMAP （Geralt.Liao）
+ *) 增加校准校验结果以EXCEL形式输出（保留LOG形式） （Geralt.Liao）
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V8.5.8
+Release Time    : 2023/05/19
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Updated, to support the latest re-organized server address;
+ *) Add "instrument.bert._400g_pg4" library;     (Karl.Ren)
+ *) Update "instrument.bert._50g" library;       (Karl.Ren)
+ *) Add "device.dsp.inphi.atlasone" library;     (Jack.Yao)
+ *) Add project "110-0151-10";                   (Jack.Yao)
+ 
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V8.5.7
+Release Time    : 2023/04/26
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Add "instrument.bert._50g" library;           (Karl.Ren)
+ *) Add "common.HttpClient" library;
+ *) Change server connection from FTP to HTTP;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The reported DDM_ITEC may be incorrect;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V8.5.6
+Release Time    : 2023/01/29
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Add "device.dsp.inphi.spicaplus" related API; (Jack.Yao)
+ *) Add project "110-0150-00" supporting;         (Jack.Yao)
+ *) Updated, for project "Credo Dove 100";        (Karl.Ren)
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The SYS_GetCocpuList() will return incorrect list, for I2C interface;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V8.5.5
+Release Time    : 2023/01/17
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Add "Credo_Dove100" supporting; (Karl.Ren)
+ *) Add "instrument.smu" supporting;
+ *) Add project "CPON-DC-EVB";
+ *) Update common.vt.ReadKey() API;
+ *) Minor optimized, for common.cli part;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The SYS_GetCocpuList() will return incorrect list, for MDIO interface;
+ *) Fix bug: The device.eeprom.i2c accessing may be failed, for some devices;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V8.5.4
+Release Time    : 2022/04/29
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Optimized, for "instrument.opm.opm" part;
+ *) Update plugin/ber part;
+ *) Enhance EEPROM related command part;
+ *) Add new project supporting:
+   -> DUT: 110-0133-20
+   -> DUT: 110-F023-20
+   -> FVT: 100G-QSFP28-LR1
+ 
+ ****************  Bug Fixing  ****************
+ *) Bug fixing, for device.cdr.gn2104s related;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V8.5.3
+Release Time    : 2022/03/25
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add DCA instrument supported; (By Xin.Liu)
+ *) Add project "110-0141-20" supporting; (By Jack.Yao)
+ *) Re-design RDI-SPIM part;
+ *) Add "spim_rw" command;
+ 
+ ****************  Enhancement  ***************
+ *) Updated, to support no data writing for "i2cm_w" command;
+ *) Update memmap parser part, to support additional memmap header;
+ *) Update "bridge.dll" to rev. 110-E004-00-02-06-00;
+ *) Add "pg3_v1.3.2.1066.dll";
+ 
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V8.5.2
+Release Time    : 2021/11/19
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Add "16bit CoCPU address mode" supporting;
+ *) Update "bridge.dll" to rev. 110-E004-00-02-05-04;
+ *) Update instrument.i2cm part, to support auto-write-delay-time (value:-1, maximum timeout 1000ms);
+ *) Change die from porrima API dll internal to RDI re-changeable;
+ *) Optimize device.dsp.inphi.porrima library;
+ *) Add "alcor_v1.0.1.444.dll";
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The reported CoCPU_ADC voltage may be incorrect;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V8.5.1
+Release Time    : 2021/08/03
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Updated, for Sitrus DSP part;
+ *) Enhance dsp.inphi.porrima part, to support more than one DSP;
+ *) Add "alcor_v1.0.0.373.dll";
+ *) Add "porrima_v1.10.915.dll";
+ *) Add project "110-0144-00";
+ 
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V8.5.0
+Release Time    : 2021/05/21
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add 12nm Sitrus-DSP supporting;
+ *) Add "OPM-E100" calibration supporting;
+ *) Add project "110-0137-10" supporting;
+ *) Add "TEC Oven CR Rev1" project;
+ *) Add "alcor_v0.2.0.254.dll";
+ 
+ ****************  Enhancement  ***************
+ *) Enhance "GPIO Write" command, add mask parameter;
+ *) Updated: If exception raised, during command executing, it will not cause RDI exit;
+ *) Optimize source code;
+ 
+ ****************  Bug Fixing  ****************
+ *) Bug fixing, for OPM part;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V8.4.4
+Release Time    : 2021/03/03
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Add "PolarisB_new API v1.11.865" with I2C interface supporting;
+ *) Add "Alcor API v0.1.0.128" with I2C interface supporting;
+ *) Add new project supporting:
+     -> 110-0114-40
+     -> 110-0139-00
+     -> 110-0100-10
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The RDI-I2CM may be executed failed, for 16-bit address mode;
+ *) Fix bug: The CFG_SET() API doesn't support CFPx;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V8.4.3
+Release Time    : 2021/01/28
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Optimize "adc_m/vdac_m/idac_m" display;
+ *) Updated: If command execute failed, it will not raise RDI exiting;
+ *) Optimize CLI core part, to support dynamic add/delete command list;
+ 
+ ****************  Bug Fixing  ****************
+ *) Bug fixing, for project "110-0100-00";
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V8.4.2
+Release Time    : 2021/01/25
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Add color display supporting, for CLI command result;
+ *) Add "porrima_write_lut_ltx" command for dsp.inphi.porrima;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The RDI commands may be executed failed, for some cases;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V8.4.1
+Release Time    : 2021/01/22
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ N/A
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The "i2cm_r" command may return incorrect result;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V8.4.0
+Release Time    : 2021/01/21
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add BL32F32x2 device boot download supporting;
+ *) Updated RDI-I2CM part, to support 16bit address width;
+ *) Update ATE library to rev. 111-2004-02-00-0005-25;
+ 
+ ****************  Enhancement  ***************
+ *) Update Sitrus-DSP related; (by Xin.Liu)
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The GetCocpuList() may return incorrect result;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V8.3.1
+Release Time    : 2020/12/08
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Add new command "eeprom_r" & "eeprom_w" supporting;
+ *) Update device.sitrus part;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The EEPROM can't be accessed, via MDIO interface;
+ *) Bug fixing, for RDI-EEPROM part;
+ *) Known bug fixing;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V8.3.0
+Release Time    : 2020/11/30
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add supporting, for new instrument type "OSC";
+ 
+ ****************  Enhancement  ***************
+ *) Add project "Instrument - TEC-Oven-Rev2";
+ *) Update "bridge.dll" to rev. 110-E004-00-02-04-00;
+ *) Change RDI timeout value from 200ms to 500ms;
+ *) Optimize source code;
+ 
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V8.2.0
+Release Time    : 2020/10/28
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add RDI-EEPROM supporting;
+ 
+ ****************  Enhancement  ***************
+ *) Optimize 400G-BERT API part;
+ *) Add project "FVT: 110-0137-00" supporting;
+ *) Update project "110-0136-00";
+ 
+ ****************  Bug Fixing  ****************
+ *) Known bug fixing;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V8.1.2
+Release Time    : 2020/10/10
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Update, for "110-0129-00";
+ *) Add latest sitrus DSP firmware;
+ 
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V8.1.1
+Release Time    : 2020/09/07
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Use another way, to install RDI;
+ 
+ ****************  Bug Fixing  ****************
+ *) Known bug fixing;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V8.1.0
+Release Time    : 2020/08/24
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Updated, to fully support QSFP-DD;
+ *) Add CoCPU GPIO/ADC/VDAC/IDAC monitor supporting;
+ 
+ ****************  Enhancement  ***************
+ *) Optimize RDI core part;
+ *) Separated CoCPU device;
+ *) Enhance "vdac_w" "idac_w" command, to support CoCPU;
+ *) Delete "adc_r" "vdac_r" "idac_r" command;
+ *) Add dev-polarisb API v1.10.831 supporting;
+ *) Update Sitrus API to V0.24.9;
+ *) Updated, for "110-0133-00";
+ *) Disable log message for XMLRPC-Server;
+ 
+ ****************  Bug Fixing  ****************
+ *) Known bug fixing;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V8.0.2
+Release Time    : 2020/06/29
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Minor update Auto-Update form;
+ *) Disable log message for XMLRPC-Server;
+ *) Updated, for "110-0133-00";
+ *) Optimize source code;
+ 
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V8.0.1
+Release Time    : 2020/06/29
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Updated, to prompt to install python.
+ 
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V8.0.0
+Release Time    : 2020/06/23
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Change python to V3.7.7;
+ 
+ ****************  Enhancement  ***************
+ *) Optimize SwitchPage() part;
+ *) Update dev.gearbox.porrima to support latest API;
+ *) Add project "110-0129-00";
+ *) Add project "110-0136-00";
+ *) Add Sitrus DSP supporting;
+ *) Updated, for "110-0133-00";
+ *) Make sure the returned device list is always sorted;
+ *) Optimize source code;
+ 
+ ****************  Bug Fixing  ****************
+ *) Known bug fixing;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V7.3.1
+Release Time    : 2020/05/09
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Updated, to provide more stable update progress;
+ 
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V7.3.0
+Release Time    : 2020/05/08
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add "instrument.bert._200g" library;
+ *) Add "instrument.oven" library;
+ *) Add "dut.inst" library;
+ 
+ ****************  Enhancement  ***************
+ *) Update "FVT-110-0123-20", add PowerOn_Test;
+ *) Add 200G-BERT test cases;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The python is not fully upgraded to V2.7.18;
+ *) Fix bug: The RDI XMLRPC-Server doesn't have returned message;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V7.2.2
+Release Time    : 2020/04/26
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Enhance device.gearbox.polarisb part;
+ *) Update device.gearbox.polarisb part: Add "uploaded DSP rule" supporting;
+ *) Disable log message for XMLRPC-Server;
+ 
+ ****************  Bug Fixing  ****************
+ *) Bug fixing, for RDI core part;
+ *) Fix bug: The RDI-xmlrpc server can't be initialized correctly;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V7.2.1
+Release Time    : 2020/04/24
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Update python to V2.7.18;
+ 
+ ****************  Enhancement  ***************
+ *) Enhance xmlrpc server part, to support configurable IP/PORT;
+ *) Add fast selection product/project supporting;
+ *) Remove VCVT supporting;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: Die[1:3] can't be accessed correctly;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V7.2.0
+Release Time    : 2020/04/13
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add RDI-SPIM supporting;
+ 
+ ****************  Enhancement  ***************
+ *) Add "PolarisB API v1.10.794" supporting;
+ *) Add: auto load memmap file for CFP, during init;
+ *) Update RDI core part, to support DUT auto-reported options;
+ *) Update common.vt library: add "vcvt" supporting;
+ *) Update: Change RDI be auto-connected, and remove "bRDI" parameter supporting;
+ *) Update: Change stderr log to be auto pop, and remove "bSysCmd" parameter supporting;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The RDI may be crashed during init, while dumping the DUT reported logs;
+ *) Fix bug: The ATE integrated RDI will crash on some PC;
+ *) Bug fixing, for memmap.parser;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V7.1.6
+Release Time    : 2020/03/25
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Add: auto load memmap file, during init;
+ *) Add "110-0133-00" project supporting;
+ *) Update "OPM-Rev3", to reduce calibration time;
+ *) Update "bridge.dll" to rev. 110-E004-00-02-02-03;
+ 
+ ****************  Bug Fixing  ****************
+ *) Bug fixing;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V7.1.5
+Release Time    : 2020/03/18
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Update "Instrument Config Tool";
+ *) Updated, for OPM-Rev2;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The Printf() function will not auto saved into log file;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V7.1.4
+Release Time    : 2020/03/16
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Minor update, for OPM_Rev2;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The reboot command doesn't take effect;
+ *) Bug fixing, for CLI continuous executing commands;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V7.1.3
+Release Time    : 2020/01/19
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Expand "io_m", to support CoCPU GPIO display;
+ *) Updated, to support 32-bit I2C slave address;
+ *) Update DUT part, add more API;
+ *) Add short color type supporting;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: Some commands can't be executed;
+ *) Bug fixing, for CLI part;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V7.1.2
+Release Time    : 2019/12/11
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Redirect polarisb API printf output;
+ 
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V7.1.1
+Release Time    : 2019/12/06
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ N/A
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The RDI may be crash for some cases;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V7.1.0
+Release Time    : 2019/12/06
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add QSFP-DD supporting;
+ 
+ ****************  Enhancement  ***************
+ N/A
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The rdi.mdiom interface will return incorrect data, for I2C-RDI interface;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V7.0.0
+Release Time    : 2019/12/02
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add product/project/bridge quick selection supporting;
+ *) Add "XMLRPC server mode" supporting;
+ 
+ ****************  Enhancement  ***************
+ *) Format to use common.console as standard input/output;
+ *) Rename common.console to common.vt;
+ *) Re-write common.vt library, to support multiple terminal;
+ *) Optimize common.cli library;
+ *) Updated, for "Instrument-OPM(Rev3)";
+ *) Update instrument.voa library, set to default enabled, w/ maximum attenuation;
+ *) Add ascii character display for "m_r";
+ *) Add API: converter.UintToList();
+ *) Optimize RDI core part;
+ *) Add PA0 format GPIO;
+ *) Change RDI color;
+ *) Enhance io_m/adc_m/vdac_m/idac_m command display;
+ *) Updated, for "110-0100-00" project;
+ *) Update "instrument.opm" part, to support offset, during initialization;
+ *) Add command "polarisb_config_lm";
+ *) Optimize source code;
+ *) Updated, can work on directory with space;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: Some rev1 OSW/VOA/OPM is unsupported;
+ *) Known bug fixing;
+ 
+ ****************  Others  ********************
+ *) Update RDI_Protocol.xls;
+ 
+===============================================================================
+ 
+Release Version : V6.8.1
+Release Time    : 2019/09/02
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Update "Instrument: VOA-Rev3" calibration: add 1310/1550nm auto-wavelength switching;
+ *) Correct OPM/OSW/VOA returned device name;
+ *) Improve VOA calibration accuracy;
+ *) Correct get OSRC TxPower part, to be more reasonable;
+ *) Add "OSW-6108C" & "OSW-1208C" calibration supporting;
+ *) Optimize source code;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The OSW-6102C can't be controlled;
+ *) Fix bug: The opm.GetPower() is extremely slow;
+ *) Known bug fixing;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V6.8.0
+Release Time    : 2019/08/21
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add "device.cdr.m38053" supporting;
+ *) Add "Instrument: CDR-Rev1" supporting;
+ *) Add project "110-F020-00" supporting;
+ *) Add auto-backup calibration data supporting, for VOA;
+ *) Add "self-verify" for VOA calibration supporting;
+ 
+ ****************  Enhancement  ***************
+ *) Update "Instrument - 110-F001-20", to support latest VOA, w/ output OSW;
+ *) Add calibrate supporting for VOA-1203C;
+ *) Change common.console to use .net provided API;
+ *) Update instrument related, add GetDeviceName() API supporting;
+ *) Update "bridge.dll" to rev. 110-E004-00-02-03-00;
+ *) Optimize RDI update check process, to be more reasonable;
+ *) Improve VOA calibration accuracy;
+ 
+ ****************  Bug Fixing  ****************
+ *) Known bug fixing;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V6.7.0
+Release Time    : 2019/05/27
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add "RSSI Calibration" supporting;
+ *) Add project "FVT - 110-0128-00";
+ 
+ ****************  Enhancement  ***************
+ *) Add multiple ASIC instance supporting, for INPHI-GUI;
+ *) Enhance instrument.OPM2.GetPower() API: add "vWavelength" supporting;
+ *) Add color display for RSSI_Scan;
+ 
+ ****************  Bug Fixing  ****************
+ *) Bug fixing, for PolarisB part;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V6.6.1
+Release Time    : 2019/05/20
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Updated, for instrument calibration part;
+ *) Updated, for "BurnIn-System";
+ *) Minor update instrument-OSRC;
+ *) Update instrument-bridge part;
+ *) Add default timeout 3 seconds, for FtpClient;
+ 
+ ****************  Bug Fixing  ****************
+ *) Bug fixing, for PolarisB part;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V6.6.0
+Release Time    : 2019/05/09
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add polarisb API v1.6.658 supporting;
+ *) Add multiple API version supporting, for polarisb/porrima part;
+ *) Add "Instrument - OPM-Rev3" supporting;
+ 
+ ****************  Enhancement  ***************
+ *) Update for instrument-OPM(Rev2);
+ 
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V6.5.0
+Release Time    : 2019/04/24
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Update instrument OSW/VOA/OPM part, to support all version OSW/VOA/OPM;
+ *) Add new library:
+     -> device.cdr.gn2104s
+     -> device.gearbox.porrima
+ *) Add new project:
+     -> 110-0123-20
+ *) Add new command: i2cm_rmw / mdiom_rmw;
+ 
+ ****************  Enhancement  ***************
+ *) Update polarisb part: Merge 3-tap & 7-tap eye tuning into one API;
+ *) Update PolarisB part: Add both DUT/DLL provided "config_eye" command supporting;
+ *) Updated, for "110-F003-00";
+ *) Enhance CLI, for comment part;
+ *) Improve RDI responding time;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The incorrect device may be auto-selected, change to prompt to select;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V6.4.1
+Release Time    : 2019/03/05
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Improve RDI responding time;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The RDI may be halt, during initializing;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V6.4.0
+Release Time    : 2019/03/05
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Update dev-PolarisB: Update API to V1.4.524;
+ *) Add RDI-Memory supporting, for MDIOM;
+ 
+ ****************  Enhancement  ***************
+ *) Update device-polarisb: add "polarisb_dump_hrx_debug" command supporting;
+ *) Add "reboot" command supporting;
+ *) Improve RDI responding time;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The RDI can't be connected, for EVB-MDIOM;
+ *) Fix bug: The EVB-MDIOM stderr log can't be print out;
+ *) Bug fixing for memory address display;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V6.3.0
+Release Time    : 2019/01/18
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add RDI-Memory supporting;
+ *) Add MLX90615 (Temperature Sensor) supporting;
+ *) Add project "110-F016-00" supporting;
+ 
+ ****************  Enhancement  ***************
+ *) Update "bridge.dll" to rev. 110-E004-00-02-02-03;
+ *) Update device-polarisb part;
+ *) Optimize RDI core part;
+ *) Add "Vendor Mode" password supporting;
+ *) Updated, for OSW-Rev3;
+ *) Updated, for VOA-Rev3;
+ *) Add "eeprom_sign" command supporting, for Instrument-Nin1;
+ *) Improve Instrument-100G-BERT stability;
+ *) Add color supporting, for DUT information;
+ *) Add color supporting, for DUT-reported-log;
+ *) Update common.utility library: Add CRC8()/CRC32() supporting;
+ *) Update common.cli library, add run-time configurable continuous interval supporting;
+ 
+ ****************  Bug Fixing  ****************
+ *) Bug fixing;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V6.2.0
+Release Time    : 2019/01/18
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add "RSSI Scanning" supporting;
+ *) Add "LOS Threshold Scanning" supporting;
+ 
+ ****************  Enhancement  ***************
+ *) Update instrument-OPM2, add GetPower() by wavelength supporting;
+ *) Update instrument OPM/VOA/OSW type-A (1st-generation instrument) supporting;
+ *) Minor update BER figure size;
+ 
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V6.1.0
+Release Time    : 2019/01/18
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Re-add BER figure supporting;
+ 
+ ****************  Enhancement  ***************
+ N/A
+ 
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V6.0.1
+Release Time    : 2019/01/18
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Remove BER figure supporting; (will be added in future)
+ *) Update "DUT - EVB-MDIOM" part;
+ 
+ ****************  Bug Fixing  ****************
+ *) Bug fixing for MDIOM-CLI;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V6.0.0
+Release Time    : 2019/01/17
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add project "110-F001-20";
+ *) Add project "Instrument: OSW-Rev3";
+ *) Add project "Instrument: VOA-Rev3";
+ *) Add project "FVT: 110-0123-00";
+ *) Add device-eeprom supporting;
+ *) Add Instrument-BERT supporting;
+ *) Add "EVB: 110-F012-00" supporting;
+ *) Update DUT Interface: Add more API supporting:
+     -> SetVendorName()
+     -> SetVendorPN()
+     -> SetVendorSN()
+     -> SetDateCode()
+     -> GetDDM()
+     -> GetStatus()
+ *) Add "BER Scanning", for FVT projects:
+     -> 110_0106_00
+     -> 110_0107_00
+     -> 110_0114_00
+     -> 110_0114_10
+     -> 110_0123_00
+ *) Add "TDP Testing" for "200G-CFP2";
+ *) Add "common.memmap" library;
+ *) Add python site-packages supporting;
+ 
+ ****************  Enhancement  ***************
+ *) Update "bridge.dll" to rev. 110-E004-00-02-01-00;
+ *) Enhance console.Write() highlight color;
+ *) Add "m" command supporting, for all DUT;
+ *) Add "ACK Polling" supporting, for all I2CM interface;
+ *) Update instrument-I2CM, add variable offset length for Read() supporting;
+ *) Update common.converter library;
+ *) Enhance I2CM/MDIOM/RDI ReadBit()/WriteBit() API, to support BitField;
+ *) Add "InstrumentKey" parameter for all instrument/interface;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The RDI may not start, if network is unstable;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V5.1.0
+Release Time    : 2018/12/27
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add Instrument-SourceMeter supporting;
+ *) Add "Instrument/ROSA-DC-EVB" supporting;
+ 
+ ****************  Enhancement  ***************
+ *) Optimize VOA(Rev2) calibration accuracy;
+ *) Update DEV-PolarisB: add more mode supporting;
+ *) Move testing related part to FVT project;
+ 
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V5.0.2
+Release Time    : 2018/12/05
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Add "Vendor Mode" password supporting;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The ShowInfo will display incorrect result, for SFPx products;
+ *) Bug fixing, for some projects;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V5.0.1
+Release Time    : 2018/12/04
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Change product selection timeout to 3 seconds;
+ *) Update project "Instrument - VOA(Rev2)";
+ *) Minor update log file related API;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The RDI can't be started on some PC;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V5.0.0
+Release Time    : 2018/12/03
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add DUT type supporting;
+ *) Add "UDF" project type supporting;
+ *) Add new firmware auto-detect supporting;
+ *) Change RDI root file, to be written with C#;
+ 
+ ****************  Enhancement  ***************
+ *) Add RDI command "info" supporting;
+ *) Merge all INPHI PolarisB serials chip into "device/inphi/polarisb.py";
+ *) Update project "110-0114-00": Add command "backup_config / restore_config" supporting;
+ *) Change to always show the exception log;
+ 
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V4.2.1
+Release Time    : 2018/11/12
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Add project "110-0114-10" supporting;
+ *) Update project "Instrument - OPM(Rev2)";
+ *) Update "Instrument-Bridge": Force scanned devices are sorted;
+ *) Update "Instrument-VOA": add maximum attenuation supporting;
+ *) Update "Instrument-OPM" library;
+ *) Update "BaseHTTPServer.py", to improve INPHI GUI speed;
+ *) Correct RDI default prompt name;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The Instrument-OPM-OPM2 may init failed;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V4.2.0
+Release Time    : 2018/11/02
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Update python to V2.7.15 (x86);
+ 
+ ****************  Enhancement  ***************
+ *) Update "python27.zip": delete unsupported "curses" package;
+ *) Update python embedded part;
+ *) Merge Rev2 instrument library;
+ *) Simplify project entry part;
+ *) Add LOG_DIR supporting;
+ 
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V4.1.0
+Release Time    : 2018/09/29
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Embedded the standard python library into python27.zip;
+ 
+ ****************  Enhancement  ***************
+ *) Force do not generate *.pyc file, for python;
+ *) Update project "110-F011-00";
+ *) Update project "110-0114-00";
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The Instrument-OPM will init failed for some cases;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V4.0.0
+Release Time    : 2018/09/17
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Completely remove IronPython supporting; (user "pythonnet" package to instead)
+ *) Classify project into RDI/FVT/Instrument;
+ *) Add project "110-F001-10" supporting;
+ *) Add self-made Rev2 Instrument supporting;
+ *) Add "Release Mode" supporting;
+ 
+ ****************  Enhancement  ***************
+ *) Update project "110-F011-00": Embedded IN015025 API into RDI;
+ *) Improve INPHI GUI speed;
+ *) Updated: Only set console setting, for win10;
+ *) Add basic DUT type supporting: CFPx/QSFPx/SFPx/EVB;
+ *) Delete some projects supporting, which are replaced by basic DUT types;
+ 
+ ****************  Bug Fixing  ****************
+ *) Bug fixing for project "110-0100-00";
+ *) Minor bug fixing for Common-Console API;
+ *) Fix adc_m/vdac_m/idac_m print alignment issue;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V3.1.2
+Release Time    : 2018/07/25
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Add "delay" command;
+ *) Update project "110-0123-00": Add "download_cocpu_fw" command supporting;
+ *) Update project "110-F001-02", to support the latest VOA firmware;
+ *) Update project "110-F001-03";
+ *) Add project "110-F011-00" supporting;
+ 
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V3.1.1
+Release Time    : 2018/07/09
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Update Instrument-Bridge related;
+ *) Updated project "110-0100-00": delete unsupported calibration method;
+ *) Updated project "110-F001-03";
+ *) Add project "110-0114-00_FVT" supporting;
+ *) Add project "110-0104-01" supporting;
+ *) Add project "110-0117-00" supporting;
+ *) Add project "110-0119-00" supporting;
+ *) Add project "110-0121-00" supporting;
+ *) Add project "110-0122-00" supporting;
+ *) Add project "110-0123-00" supporting;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bugs for project "110-0123-00": some commands are executed incorrectly;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V3.1.0
+Release Time    : 2018/05/22
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Update low-level DLL to "110-E004-00-02-00-02", to support both USB-Xpress/USB-HID devices;
+ *) Add CPython/IronPython selection, during "RDI.bat" initializing; (CPython is selected by default, press 'i' to select IronPython)
+ 
+ ****************  Enhancement  ***************
+ *) Update "SimpleUpdateChecker" tool, to remove the error MessageBox, if server is not available;
+ *) Add project "110-F002-01" supporting;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The Instrument library can't support IronPython;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V3.0.2
+Release Time    : 2018/04/25
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Update "SimpleUpdateChecker" tool, to remove the error MessageBox, if server is not available;
+ 
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V3.0.1
+Release Time    : 2018/04/25
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Add "ReleaseNote.txt";
+ *) Minor update common-logger part;
+ 
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V3.0.0
+Release Time    : 2018/04/24
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add auto-update supporting;
+ 
+ ****************  Enhancement  ***************
+ *) Add missing CPython packages;
+ *) Update project "110-0114-00": Add both line/host side PRBS supporting;
+ *) Update project "110-0114-00": Add dual PRBS supporting;
+ *) Update "110-0114-00": Add "XML-RPC Server" supporting, for Inphi GUI;
+ *) Updated, to support dynamically change window size;
+ 
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ *) Optimize RDI part;
+ 
+===============================================================================
+ 
+Release Version : V2.0.1
+Release Time    : 2018/04/09
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ N/A
+ 
+ ****************  Enhancement  ***************
+ *) Update common.console API;
+ *) Update "instrument.dll" to rev. 110-E004-00-01-00-05;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The Instrument-I2C/MDIOM API, to access "instrument.dll" may be incorrect;
+ *) Fix bug: The stderr pop for RDI-MDIOM is not supported;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V2.0.0
+Release Time    : 2018/04/08
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add both CPython/IronPython supporting, by calling RDI.bat with argument "-i"; (default, CPython is selected)
+ *) Add auto-dump redirected stderr message from DUT supporting, while connected to DUT;
+ *) Add project "110-F009-00" supporting;
+ *) Add project "110-0120-00" supporting;
+ *) Add project "110-0114-00" supporting;
+ *) Add project "BurnIn-System" supporting;
+ *) Add IN015050 test script;
+ 
+ ****************  Enhancement  ***************
+ *) Update project "110-0100-00": Add "download_cocpu_fw" command supporting;
+ *) Update project "110-F007-01";
+ *) Update project "110-F001-02";
+ *) Update project "110-F001-03";
+ *) Use "instrument.dll" (110-E004-00-01-00-04) to replace .Net DLL, to support CPython;
+ *) Update Common-CLI library;
+ *) Update CLI/Console part;
+ *) Improve RDI connecting stability;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug: The MDIO-CMD may working abnormally;
+ 
+ ****************  Others  ********************
+ *) Updated, to only support specific project file name format;
+ *) Update RDI.bat;
+ 
+===============================================================================
+ 
+Release Version : V1.5.0
+Release Time    : 2018/02/06
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add project "110-F008-00" supporting;
+ *) Add project "110-0107-01" supporting;
+ *) Add project "110-0118-00" supporting;
+ *) Add project "110-F007-00" supporting;
+ 
+ ****************  Enhancement  ***************
+ *) Update project "110-0113-00": Add "2104s_eye" command supporting;
+ *) Update project "110-F002-00";
+ *) Update project "110-0100-00";
+ *) Update project "110-0100-00", to match firmware rev. 110-0100-00-01-01-11, for RSSI calibration;
+ 
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V1.4.0
+Release Time    : 2018/01/08
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add project "110-F007-01" supporting;
+ *) Add project "110-0105-00" supporting;
+ *) Add project "110-0104-00" supporting;
+ *) Add project "110-0113-00" supporting;
+ *) Add project "110-0116-00" supporting;
+ *) Add RDI-MDIOM supporting;
+ *) Add RDI-I2CM 2nd bus supporting;
+ *) Add Common-CDB library;
+ *) Add Instrument-OSW library;
+ 
+ ****************  Enhancement  ***************
+ *) Updated, to support the 2nd I2C bus;
+ *) Update project "110-0100-00";
+ *) Update project "110-0100-00": Add RSSI calibration supporting;
+ *) Update project "110-0100-00": Add "scan_rssi" command supporting;
+ *) Update project "110-0100-00": Add "scan_rssi_calibrate" command;
+ *) Update project "110-F001-02";
+ *) Update project "110-F001-03";
+ *) Update project "110-0106-00";
+ *) Update project "110-F003-00";
+ *) Update project "110-F001-03": Add GenRay LAN-WDM4 OPM as calibrating reference, to improve calibration speed a lot;
+ *) Update project "110-0107-00": Add "2104s_eye" command supporting;
+ *) Update project "110-0106-00": Add "2104s_eye" command supporting;
+ *) Update "2104s_eye" command, to be more smooth;
+ *) Update common-console library;
+ *) Format RDI-I2CM/MDIOM API, to be the same with I2CM/MDIOM;
+ *) Update library;
+ 
+ ****************  Bug Fixing  ****************
+ *) Change VOA maximum attenuation from 60dBm to 50dBm, to work-around ATE library issue;
+ *) Update OPM driver, to work-around the dll issue;
+ *) Bug fixing for RDI-I2CM;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V1.3.0
+Release Time    : 2017/10/26
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add project "110-F002-00" supporting;
+ *) Add project "110-F004-00" supporting;
+ 
+ ****************  Enhancement  ***************
+ *) Updated, for project "110-F001-02";
+ 
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V1.2.0
+Release Time    : 2017/09/25
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add project "110-F001-04" supporting;
+ *) Add project "110-F001-03" supporting;
+ *) Add Instrument-VOA supporting;
+ *) Add RDI auto-connect supporting;
+ *) Add Instrument-VOA (HP8156A) supporting;
+ *) Add Instrument-OSRC supporting;
+ 
+ ****************  Enhancement  ***************
+ *) Re-write I2CM low-level API, add I2CM.Stream() API;
+ *) Optimize CLI part: Add multi-line command supporting;
+ *) Update library;
+ 
+ ****************  Bug Fixing  ****************
+ *) Fix bug of I2CM low-level API;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V1.1.0
+Release Time    : 2017/08/24
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Add project "110-0115-00" supporting;
+ *) Add project "110-F001-02" supporting;
+ *) Add Instrument-OPM related API;
+ 
+ ****************  Enhancement  ***************
+ *) Update, for 110-0106-00;
+ *) Rename project 110-0112-00 to 110-F005-00;
+ *) Correct for 110-F003-00;
+ 
+ ****************  Bug Fixing  ****************
+ *) Bug fixing for I2CM part;
+ *) Bug fixing for MDIOM part;
+ *) Fix bug: The RDI-MDIOM for I2CM interface is implemented incorrectly;
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 
+Release Version : V1.0.0
+Release Time    : 2017/07/27
+Released By     : Panda.Xiong
+ 
+Release Notes   :
+ ****************  What's New  ****************
+ *) Initial release;
+ 
+ ****************  Enhancement  ***************
+ N/A
+ 
+ ****************  Bug Fixing  ****************
+ N/A
+ 
+ ****************  Others  ********************
+ N/A
+ 
+===============================================================================
+ 

@@ -1,0 +1,39 @@
+PLL_FSYN
+tp	PGATE	VCOCAP
+13	1.014	36
+Finch_ana_reg_rx_pll_0
+tp	PGATE	VCOCAP
+13	1.015	27
+Finch_ana_reg_rx_pll_1
+tp	PGATE	VCOCAP
+13	1.208	16
+Quail_tx_Pelican_ana_reg_0
+tp	PGATE	VCOCAP
+13	0.991	27
+Quail_tx_Pelican_ana_reg_1
+tp	PGATE	VCOCAP
+13	1.208	16
+Pelican_ana_reg_tx_pll_lane_0
+tp	PGATE	VCOCAP
+13	0.941	38
+Pelican_ana_reg_tx_pll_lane_1
+tp	PGATE	VCOCAP
+13	1.208	40
+Pelican_ana_reg_tx_pll_lane_2
+tp	PGATE	VCOCAP
+13	0.947	38
+Pelican_ana_reg_tx_pll_lane_3
+tp	PGATE	VCOCAP
+13	1.208	40
+Pelican_ana_reg_rx_pll_lane_0
+tp	PGATE	VCOCAP
+13	0.974	37
+Pelican_ana_reg_rx_pll_lane_1
+tp	PGATE	VCOCAP
+13	1.208	40
+Pelican_ana_reg_rx_pll_lane_2
+tp	PGATE	VCOCAP
+13	0.976	37
+Pelican_ana_reg_rx_pll_lane_3
+tp	PGATE	VCOCAP
+13	1.208	40

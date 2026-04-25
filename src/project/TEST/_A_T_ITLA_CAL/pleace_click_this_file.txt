@@ -1,0 +1,1 @@
+askdirectory()始终卡死，可先用askopenfilename()间接实现文件夹选择（选择文件夹内任一文件，再提取其父目录）：

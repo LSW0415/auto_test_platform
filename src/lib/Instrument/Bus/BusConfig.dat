@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DriverConfig>
+  <Driver Name="HiSLIP::TCPIP0::127.0.0.1::hislip0,4880::INSTR">
+    <Item Name="TcpBoardPort" Value="0" />
+    <Item Name="Address" Value="127.0.0.1" />
+    <Item Name="Port" Value="4880" />
+    <Item Name="TimeOut" Value="500" />
+    <Item Name="BufferSize" Value="1024" />
+  </Driver>
+  <Driver Name="VISATCP::TCPIP0::127.0.0.1::inst0::INSTR">
+    <Item Name="TcpBoardPort" Value="0" />
+    <Item Name="Address" Value="127.0.0.1" />
+    <Item Name="Port" Value="4880" />
+    <Item Name="TimeOut" Value="500" />
+    <Item Name="BufferSize" Value="1024" />
+  </Driver>
+  <Driver Name="WebApi::">
+    <Item Name="Address" Value="127.0.0.1" />
+    <Item Name="Port" Value="9000" />
+    <Item Name="RequestTimeout" Value="6000" />
+  </Driver>
+  <Driver Name="TCPSOCKET::TCPIP0::127.0.0.1::4880::SOCKET">
+    <Item Name="EnableTerminationCharacter" Value="true" />
+    <Item Name="TerminationCharacterValue" Value="10" />
+    <Item Name="TcpBoardPort" Value="0" />
+    <Item Name="Address" Value="127.0.0.1" />
+    <Item Name="Port" Value="4880" />
+    <Item Name="TimeOut" Value="500" />
+    <Item Name="BufferSize" Value="1024" />
+  </Driver>
+</DriverConfig>

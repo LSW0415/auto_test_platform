@@ -1,0 +1,118 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Taclink.ATE.ITLA.Models</name>
+    </assembly>
+    <members>
+        <member name="T:Taclink.ATE.ITLA.Models.TuningSpecModel">
+            <summary>
+            调试基类
+            </summary>
+        </member>
+        <member name="P:Taclink.ATE.ITLA.Models.TuningSpecModel.PowerMin">
+            <summary>
+            功率下限
+            </summary>
+        </member>
+        <member name="P:Taclink.ATE.ITLA.Models.TuningSpecModel.PowerMax">
+            <summary>
+            功率上限
+            </summary>
+        </member>
+        <member name="P:Taclink.ATE.ITLA.Models.TuningSpecModel.StartLaserChannel">
+            <summary>
+            起始激光器通道号
+            </summary>
+        </member>
+        <member name="P:Taclink.ATE.ITLA.Models.TuningSpecModel.EndLaserChannel">
+            <summary>
+            结束激光器通道号
+            </summary>
+        </member>
+        <member name="P:Taclink.ATE.ITLA.Models.TuningSpecModel.FirstGroupStartLaserChannel">
+            <summary>
+            第一分组激光器开始通道号
+            </summary>
+        </member>
+        <member name="P:Taclink.ATE.ITLA.Models.TuningSpecModel.FirstGroupEndLaserChannel">
+            <summary>
+            第一分组激光器开始通道号
+            </summary>
+        </member>
+        <member name="P:Taclink.ATE.ITLA.Models.TuningSpecModel.SecondGroupStartLaserChannel">
+            <summary>
+            第二分组激光器开始通道号
+            </summary>
+        </member>
+        <member name="P:Taclink.ATE.ITLA.Models.TuningSpecModel.SecondGroupEndLaserChannel">
+            <summary>
+            第二分组激光器开始通道号
+            </summary>
+        </member>
+        <member name="P:Taclink.ATE.ITLA.Models.TuningSpecModel.ThirdGroupStartLaserChannel">
+            <summary>
+            第三分组激光器开始通道号
+            </summary>
+        </member>
+        <member name="P:Taclink.ATE.ITLA.Models.TuningSpecModel.ThirdGroupEndLaserChannel">
+            <summary>
+            第三分组激光器开始通道号
+            </summary>
+        </member>
+        <member name="P:Taclink.ATE.ITLA.Models.TuningSpecModel.ChannelInterval">
+            <summary>
+            通道间隔
+            </summary>
+        </member>
+        <member name="P:Taclink.ATE.ITLA.Models.TuningSpecModel.SMSRMin">
+            <summary>
+            SMSR下限
+            </summary>
+        </member>
+        <member name="P:Taclink.ATE.ITLA.Models.TuningSpecModel.SOABiasMax">
+            <summary>
+            SOA电流上限
+            </summary>
+        </member>
+        <member name="P:Taclink.ATE.ITLA.Models.TuningSpecModel.SOABiasMin">
+            <summary>
+            SOA电流下限
+            </summary>
+        </member>
+        <member name="P:Taclink.ATE.ITLA.Models.TuningSpecModel.WavelengthTolerance">
+            <summary>
+            波长误差范围
+            </summary>
+        </member>
+        <member name="P:Taclink.ATE.ITLA.Models.TuningSpecModel.TecDeltaDivisor">
+            <summary>
+            TEC2每步波长差除以值
+            </summary>
+        </member>
+        <member name="P:Taclink.ATE.ITLA.Models.TuningSpecModel.PowerPrecision">
+            <summary>
+            光功率精度
+            </summary>
+        </member>
+        <member name="P:Taclink.ATE.ITLA.Models.TuningSpecModel.PowerWavelengthPrecision">
+            <summary>
+            波长精度
+            </summary>
+        </member>
+        <member name="P:Taclink.ATE.ITLA.Models.TuningSpecModel.EtaloWavelengthPrecision">
+            <summary>
+            Etalo标定精度
+            </summary>
+        </member>
+        <member name="T:Taclink.ATE.ITLA.Models.Version">
+            <summary>
+            ATE版本号
+            </summary>
+        </member>
+        <member name="F:Taclink.ATE.ITLA.Models.Version.ATE_VERSION">
+            <summary>
+            ATE版本号
+            </summary>
+        </member>
+    </members>
+</doc>

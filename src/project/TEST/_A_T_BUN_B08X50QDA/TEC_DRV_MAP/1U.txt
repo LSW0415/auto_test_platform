@@ -1,0 +1,10 @@
+1、设置TYPE  RT_DUT_TYPE   1=COOL 2=HEAT
+2、设置模块  Hi P 
+3、 设置目标温度  72 
+4、使能  RT_EVB_CTRL_TEMP_CTRL_Enable
+5、 读取模块温度 DDM_DUT_CaseTEMP
+5、完成后  模块low P
+6、使能关闭
+
+
+PTC-

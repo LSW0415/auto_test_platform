@@ -1,0 +1,9 @@
+python37.zip
+./site-packages
+.
+../src
+../src/lib
+../src/project/UDF
+
+# Uncomment to run site.main() automatically
+#import site

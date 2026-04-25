@@ -1,0 +1,10 @@
+﻿[
+  {
+    "Location": "Wuxi",
+    "Server": "192.168.1.8"
+  },
+  {
+    "Location": "Chengdu",
+    "Server": "172.18.0.50"
+  }
+]
